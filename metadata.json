@@ -1,0 +1,5 @@
+{
+  "name": "Hospital ER Triage Sorting System",
+  "description": "A high-fidelity medical triage simulator demonstrating real-world sorting algorithms and priority queues for life-critical patient management.",
+  "requestFramePermissions": []
+}
